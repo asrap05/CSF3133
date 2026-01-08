@@ -1,0 +1,523 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+#s1 {
+    background: linear-gradient(135deg, #2d5a7b 0%, #1a3a52 100%);
+    color: white;
+    font-family: "Nunito", sans-serif;
+    text-align: center;
+    padding: 120px 20px;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#s1 h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    max-width: 1200px;
+}
+
+.introDesc {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.introDesc p {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    font-weight: 300;
+    opacity: 0.95;
+}
+
+/* Section 2 - Strategic Ship Management */
+#s2 {
+    background-color: #f5f5f5;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+.history h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.history p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #6c757d;
+    max-width: 900px;
+    margin: 0 auto 60px;
+}
+
+.management-cards {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 40px 30px;
+    flex: 1;
+    min-width: 300px;
+    max-width: 380px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    background-color: #1e4d6b;
+    color: white;
+    font-size: 24px;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #6c757d;
+    margin-bottom: 20px;
+}
+
+/* Section 4 - Financial Management Strategies */
+#s4 {
+    background-color: #e8eef3;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+.financial {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.financial > h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.financial > p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #6c757d;
+    max-width: 900px;
+    margin: 0 auto 60px;
+}
+
+.financial-content {
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: start;
+}
+
+.financial-image {
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    flex: 1;
+    max-width: 550px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    height: 400px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.financial-details {
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    flex: 1;
+    max-width: 550px;
+    text-align: left;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.financial-details:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.financial-details h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.financial-details p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+
+/* Cost Comparison Table Section */
+#cost-comparison {
+    background-color: #f9fafb;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+.table-section {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.table-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.table-section > p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #6c757d;
+    max-width: 900px;
+    margin: 0 auto 60px;
+}
+
+.table-container {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.cost-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.cost-table thead {
+    background: linear-gradient(135deg, #2d5a7b 0%, #1a3a52 100%);
+    color: white;
+}
+
+.cost-table thead th {
+    padding: 18px 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cost-table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: background-color 0.3s ease;
+}
+
+.cost-table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+.cost-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.cost-table td {
+    padding: 16px 15px;
+    color: #6c757d;
+}
+
+.cost-table td:first-child {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.cost-table td:last-child {
+    color: #1e4d6b;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.table-note {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6c757d;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Section 5 - Crew Management Excellence */
+#s5 {
+    background-color: #e8eef3;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+.crew {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.crew > h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.crew > p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #6c757d;
+    max-width: 900px;
+    margin: 0 auto 60px;
+}
+
+.crew-details {
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: left;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.crew-details h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.crew-details p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+
+/* Section 6 - Supply Chain Logistics */
+#s6 {
+    background-color: #f9fafb;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+.supply {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.supply > h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.supply > p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #6c757d;
+    max-width: 900px;
+    margin: 0 auto 60px;
+}
+
+.supply-content {
+    display: flex;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: start;
+}
+
+.supply-image {
+    background-color: white;
+    border-radius: 10px;
+    flex: 1;
+    max-width: 550px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    height: 400px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.supply-details {
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    flex: 1;
+    max-width: 550px;
+    text-align: left;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.supply-details:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.supply-details h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.supply-details p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+
+/* Call to Action Section */
+.cta-section {
+    background: linear-gradient(135deg, #3b8fc7 0%, #2b6ba3 100%);
+    padding: 80px 20px;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+}
+
+.cta-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cta-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.cta-content p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #1e3a52;
+    max-width: 800px;
+    margin: 0 auto 35px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: white;
+    color: #2b6ba3;
+    padding: 15px 40px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #2c3e50;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .management-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .financial-content,
+    .supply-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .table-container {
+        padding: 15px;
+    }
+
+    .cost-table {
+        font-size: 14px;
+    }
+
+    .cost-table thead th,
+    .cost-table td {
+        padding: 12px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    #s1 h1 {
+        font-size: 2.2rem;
+    }
+
+    .introDesc p {
+        font-size: 1rem;
+    }
+
+    .history h2,
+    .financial > h2,
+    .crew > h2,
+    .supply > h2,
+    .table-section h2,
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+
+    .cost-table thead th {
+        font-size: 12px;
+        padding: 10px 8px;
+    }
+
+    .cost-table td {
+        font-size: 13px;
+        padding: 10px 8px;
+    }
+
+    .cta-content p {
+        font-size: 1rem;
+    }
+}

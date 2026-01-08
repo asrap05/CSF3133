@@ -1,0 +1,118 @@
+.navbar{
+    display: block;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#nav-1a{
+    display: flex;
+    background-color: white;
+    width: 100%;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+.nav-links{
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: rgb(58, 118, 214);
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    margin-left: auto;
+    margin-right: 0;
+    gap: 35px;
+    overflow: visible;
+    align-items: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+ul li{
+    float: none;
+}
+
+ul li a{
+    display: block;
+    color: #333;
+    text-align: center;
+    padding: 8px 0;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 16px;
+    border-bottom: 2px solid transparent;
+}
+
+ul li a:hover{
+    color: rgb(58, 118, 214);
+    border-bottom: 2px solid rgb(58, 118, 214);
+}
+
+.nav-links a{
+    text-decoration: none;
+    padding: 5px 0;
+    width: fit-content;
+    font-family: "Nunito", sans-serif;
+}
+
+/* Logo and Title Styling */
+#nav-1a img {
+    width: 50px;
+    height: 50px;
+    margin-left: 0;
+}
+
+#nav-1a h1 {
+    margin-left: 15px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: 'Nunito', sans-serif;
+    color: rgb(58, 118, 214);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    ul {
+        gap: 20px;
+    }
+    
+    ul li a {
+        font-size: 14px;
+    }
+    
+    #nav-1a h1 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #nav-1a {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    ul {
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+        gap: 15px;
+    }
+    
+    ul li a {
+        font-size: 13px;
+        padding: 5px 0;
+    }
+}
